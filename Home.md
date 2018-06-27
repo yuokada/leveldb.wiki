@@ -6,6 +6,9 @@ Welcome to the leveldb wiki!
 ## 2018/06/27
 
 - **leveldb-api** を読んだ。
+
+  - インターフェイスが中心なので実装を読みながら戻ってくれば良い
+
 - **DBFactory.java** の実装に注目
 
   ```java
